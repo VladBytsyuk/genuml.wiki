@@ -1,7 +1,7 @@
 # Architechture
 
 - [Domain](Domain)
-- [Use Cases](Use Cases)
+- [Use Cases](UseCases)
 - [Controllers](Controllers)
 - [Parsers](Parsers)
 - [Database](Database)
