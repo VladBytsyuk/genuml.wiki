@@ -1,4 +1,3 @@
-# Use Cases
 
 ------------------------
 [Back](Architechture)
