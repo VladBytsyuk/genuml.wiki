@@ -8,3 +8,5 @@ Consists of the following layers:
 - [Parsers](Parsers)
 - [Database](Database)
 - [UI](Ui)
+
+![Architechture scheme](https://github.com/VladBytsyuk/genuml/blob/develop/img/arch_filled.png)
