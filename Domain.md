@@ -89,7 +89,7 @@ Class ```VisibilityModifier``` is an enum class that contain values ```PUBLIC```
 
 
 ## Model UML scheme
-![Model UML scheme](img/domain/model_uml_filled.png)
+![Model UML scheme](https://github.com/VladBytsyuk/genuml/blob/develop/img/domain/model_uml_filled.png)
 
 
 
