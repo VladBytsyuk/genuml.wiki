@@ -1,0 +1,103 @@
+# Domain
+
+Inner application layer. Contains only core data structures. 
+Hasn't any dependency on other application layers.
+In project placed at ```/domain``` package.
+
+## Model
+Class ```Model``` is a representation of project ```Type``` instances and dependecies
+between them. 
+
+Can be represented as directed graph, where```Type``` instances are verticies
+and ```Reference``` instances are edges.
+
+### Type
+Class ```Type``` is a representation of UML block. 
+It's an abstract class, because it shouldn't be instantiated.
+
+Contains properties:
+- ```id``` - id of ```Type``` object
+- ```name``` - name of ```Type``` object
+- ```references``` - list of ```Reference``` that describe outcoming arrows 
+from corresponding UML block
+- ```properties``` - list of ```Property``` that describe all properties (fields)
+declared in this ```Type```  object
+- ```methods``` - list of ```Method``` that describe all methods declared in this ```Type``` object
+
+Hierarchy:
+```
+Type
+ | Interface
+ └ Class
+    | Abstract class
+    | Open class
+    | Final class
+    └ Enum class
+```
+*This hierarchy will be updated in future*
+
+
+### Reference
+Class ```Reference``` is a representation of arrows between UML blocks. 
+It's an abstract class, because it shouldn't be instantiated. 
+
+Hierarchy:
+```
+Reference
+ | Association
+ | Aggregation
+ | Composition
+ └ Generalization
+```
+
+
+### Property
+Class ```Property``` is a data stucture that holds all information about class property.
+Stored in a ```Type``` as a property.
+
+Contains properties:
+- ```visibilityModifier``` - instance of enum class ```VisibilityModifier```
+- ```mutability``` - possibility change ```Property``` value
+- ```name``` - name of ```Property``` object
+- ```type``` - type of ```Property``` object
+- ```nullability``` - possibility of return ```null``` from ```Property```
+
+
+### Method
+Class ```Method``` is a data stucture that holds all information about class method.
+Stored in a ```Type``` as a property.
+
+Contains properties:
+- ```visibilityModifier``` - instance of enum class ```VisibilityModifier```
+- ```name``` - name of ```Method``` object
+- ```arguments``` - list of ```Argument``` for ```Method```
+- ```returnType``` - type of ```Method``` object
+- ```nullability``` - possibility of return ```null``` from ```Method``` object
+
+
+### Argument
+Class ```Argument``` is an data structure that holds method argument information.
+
+Contains properties:
+- ```name``` - name of ```Argument``` object
+- ```type``` - type of ```Argument``` object
+
+
+### VisibilityModifier
+Class ```VisibilityModifier``` is an enum class that contain values ```PUBLIC```, ```PRIVATE```,
+```PROTECTED``` and ```INTERNAL```.
+
+
+## Model UML scheme
+![Model UML scheme](img/domain/model_uml_filled.png)
+
+
+
+## Positions
+Class ```Positions``` holds conformity on ```Type``` id and its visual representation, such as:
+- ```(x, y)``` coordinates on canvas 
+- size of ```Type``` UML block
+- start and end points of dependency-arrow on canvas
+
+------------------------
+[Back](ARCHITECHTURE.md)
