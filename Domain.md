@@ -93,9 +93,23 @@ Class ```VisibilityModifier``` is an enum class that contain values ```PUBLIC```
 
 ## Positions
 Class ```Positions``` holds conformity on ```Type``` id and its visual representation, such as:
-- ```(x, y)``` coordinates on canvas 
-- size of ```Type``` UML block
-- start and end points of dependency-arrow on canvas
+- ```id``` - id of ```Type``` instance
+- ```coordinate``` - ```Coordinate``` of element left-top corner
+- ```size``` - ```Size``` of ```Type``` UML block on canvas
+- ```arrownsPositions``` - list of ```ArrowCoordinates``` for all ```Reference``` instances from ```Type.references```
+
+### Coordinate
+Class ```Coordinate``` is a data structure that holds ```(x, y)``` point - position of UML element on canvas.
+
+### Size
+Class ```Size``` is a data structure that holds ```(width, height)``` of UML element on canvas.
+
+### ArrowCoordinates
+Class ```ArrowCoordinates``` is a data structure that holds:
+- ```id``` - id of ```Reference``` instance
+- ```(start: Coordinate, end: Coordinate)``` - coordinates of arrow on canvas
+
+
 
 ------------------------
 [Back](Architecture)
