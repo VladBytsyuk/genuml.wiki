@@ -1,4 +1,6 @@
-Variation of Clean Architechture. Consists of the following layers:
+Variation of Clean Architecture. 
+
+Consists of the following layers:
 
 - [Domain](Domain)
 - [Use Cases](UseCases)
