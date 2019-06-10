@@ -1,4 +1,3 @@
-# Parsers
 
 ------------------------
 [Back](Architechture)
