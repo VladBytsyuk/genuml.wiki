@@ -91,12 +91,13 @@ Class ```VisibilityModifier``` is an enum class that contain values ```PUBLIC```
 
 
 
-## Positions
-Class ```Positions``` holds conformity on ```Type``` id and its visual representation, such as:
+## ElementPresentation
+Class ```ElementPresentation``` holds conformity on ```Type``` id and its visual representation, such as:
 - ```id``` - id of ```Type``` instance
 - ```coordinate``` - ```Coordinate``` of element left-top corner
 - ```size``` - ```Size``` of ```Type``` UML block on canvas
 - ```arrownsPositions``` - list of ```ArrowCoordinates``` for all ```Reference``` instances from ```Type.references```
+
 It's used to save in Model any change that user commits in the editor (such as increasing UML block or reorganizing references).
 
 
