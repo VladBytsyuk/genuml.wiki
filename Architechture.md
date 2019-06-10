@@ -1,6 +1,6 @@
 # Architechture
 
-- [Domain](DOMAIN.md)
+- [Domain](Domain)
 - [Use Cases](USECASES.md)
 - [Controllers](CONTROLLERS.md)
 - [Parsers](PARSERS.md)
