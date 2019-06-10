@@ -100,4 +100,4 @@ Class ```Positions``` holds conformity on ```Type``` id and its visual represent
 - start and end points of dependency-arrow on canvas
 
 ------------------------
-[Back](ARCHITECHTURE.md)
+[Back](Architechture)
