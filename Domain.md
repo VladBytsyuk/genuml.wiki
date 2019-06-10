@@ -1,5 +1,3 @@
-# Domain
-
 Inner application layer. Contains only core data structures. 
 Hasn't any dependency on other application layers.
 In project placed at ```/domain``` package.
