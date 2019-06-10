@@ -97,6 +97,8 @@ Class ```Positions``` holds conformity on ```Type``` id and its visual represent
 - ```coordinate``` - ```Coordinate``` of element left-top corner
 - ```size``` - ```Size``` of ```Type``` UML block on canvas
 - ```arrownsPositions``` - list of ```ArrowCoordinates``` for all ```Reference``` instances from ```Type.references```
+It's used to save in Model any change that user commits in the editor (such as increasing UML block or reorganizing references).
+
 
 ### Coordinate
 Class ```Coordinate``` is a data structure that holds ```(x, y)``` point - position of UML element on canvas.
