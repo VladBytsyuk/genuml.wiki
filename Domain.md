@@ -87,8 +87,7 @@ Class ```ElementPresentation``` holds conformity on ```Element``` id and its vis
 - ```id``` - id of ```Element``` instance
 - ```coordinate``` - ```Coordinate``` of element left-top corner
 - ```size``` - ```Size``` of ```Element``` UML block on canvas
-- ```arrownsPositions``` - list of ```ArrowCoordinates``` for all ```Reference``` instances from ```Element.references```
-- ```style``` - ```BlockStyle``` of ```Element``` UML block
+- ```style``` - ```ElementStyle``` of ```Element``` UML block
 
 It's used to save in Model any change that user commits in the editor (such as increasing UML block or reorganizing references).
 
@@ -99,19 +98,32 @@ Class ```Coordinate``` is a data structure that holds ```(x, y)``` point - posit
 ### Size
 Class ```Size``` is a data structure that holds ```(width, height)``` of UML element on canvas.
 
-### ArrowCoordinates
-Class ```ArrowCoordinates``` is a data structure that holds:
-- ```id``` - id of ```Reference``` instance
-- ```(start: Coordinate, end: Coordinate)``` - coordinates of arrow on canvas
-
-### Style
-Class ```BlockStyle``` is a data structure that holds user style decisions of current UML element.
+### ElementStyle
+Class ```ElementStyle``` is a data structure that holds user style decisions of current UML element.
 
 Contains properties:
 - ```bkgColor``` - HEX color code of UML block backround color
 - ```borderColor``` - HEX color code of UML block border color
 - ```fontColor``` - HEX color code of UML block font color
 - ```fontSize``` - value of UML block font size
+
+
+## ArrowPresentation
+Class ```ArrowPresentation``` is a data structure that holds:
+- ```id``` - id of ```Reference``` instance
+- ```start``` - ```Coordinate``` of arrow start
+- ```end``` - ```Coordinate``` of arrow end
+- ```style``` - ```ArrowStyle``` of arrow
+
+### ArrowStyle
+Class ```ArrowStyle``` is a data structure that holds user style decisions of current UML element.
+
+Contains properties:
+- ```color``` - HEX color code of arrowd color
+- ```strokeColor``` - HEX color code of arrow stroke color
+- ```fontColor``` - HEX color code of arrow font color
+- ```fontSize``` - value of arrow font size
+- ```thickness``` - value of arrow thickness
 
 
 ------------------------
