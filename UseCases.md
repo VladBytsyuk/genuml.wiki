@@ -1,6 +1,6 @@
 Inner application layer. Has dependency only on Domain layer. In project placed at ```/usecases``` package.
 
-### Model.addReference
+### Model.addReference(type, source, target)
 Creates new instance of ```Reference``` with given ```type`` from ```source``` ```Element``` to ```target``` ```Element```
 
 Arguments:
