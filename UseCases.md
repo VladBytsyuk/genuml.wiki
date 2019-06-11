@@ -1,14 +1,14 @@
-Inner application layer. Contains only pure (*extension?*) functions that received any ```Model``` element and returns new modified ```Model``` element. Has dependency only on Domain layer. In project placed at ```/usecases``` package.
+Inner application layer. Has dependency only on Domain layer. In project placed at ```/usecases``` package.
 
-## Element
-
-### changeName
-Takes ```Element``` class instance and creates new instance with new ```Element.name```
+### Model.addReference
+Creates new instance of ```Reference``` with given ```type`` from ```source``` ```Element``` to ```target``` ```Element```
 
 Arguments:
-- newName - ```String```
+- type - ```ReferenceType```
+- source - ```Element``` that sends ```Reference```
+- target - ```Element``` that received ```Reference```
 
-Return type: ```Element```
+Return type: ```Reference```
 
 
 ------------------------
