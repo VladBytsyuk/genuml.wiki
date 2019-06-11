@@ -9,30 +9,23 @@ between them.
 Can be represented as directed graph, where```Type``` instances are verticies
 and ```Reference``` instances are edges.
 
+### ElementType
+Class ```ElementType``` is an enum class that contain values ```INTERFACE```, ```FINAL_CLASS```,
+```OPEN_CLASS```, ```ABSTRACT_CLASS``` and ```ENUM_CLASS```.
+
 ### Type
 Class ```Type``` is a representation of UML block. 
 It's an abstract class, because it shouldn't be instantiated.
 
 Contains properties:
 - ```id``` - id of ```Type``` object
+- ```elementType``` - ```ElementType``` of ```Type``` object
 - ```name``` - name of ```Type``` object
 - ```references``` - list of ```Reference``` that describe outcoming arrows 
 from corresponding UML block
 - ```properties``` - list of ```Property``` that describe all properties (fields)
 declared in this ```Type```  object
 - ```methods``` - list of ```Method``` that describe all methods declared in this ```Type``` object
-
-Hierarchy:
-```
-Type
- | Interface
- └ Class
-    | Abstract class
-    | Open class
-    | Final class
-    └ Enum class
-```
-*This hierarchy will be updated in future*
 
 
 ### Reference
