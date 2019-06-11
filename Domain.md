@@ -11,7 +11,7 @@ and ```Reference``` instances are edges.
 
 ### ElementType
 Class ```ElementType``` is an enum class that contain values ```INTERFACE```, ```FINAL_CLASS```,
-```OPEN_CLASS```, ```ABSTRACT_CLASS``` and ```ENUM_CLASS```.
+```OPEN_CLASS```, ```ABSTRACT_CLASS``` and ```ENUM_CLASS```. *(values can be added in the future)*
 
 ### Type
 Class ```Type``` is a representation of UML block. 
