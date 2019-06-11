@@ -27,20 +27,18 @@ from corresponding UML block
 declared in this ```Type```  object
 - ```methods``` - list of ```Method``` that describe all methods declared in this ```Type``` object
 
+### ReferenceType
+Class ```ReferenceType``` is an enum class that contain values ```ASSOCIATION```, ```AGGREGATION```,
+```COMPOSITION``` and ```GENERALIZATION```.
 
 ### Reference
-Class ```Reference``` is a representation of arrows between UML blocks. 
-It's an abstract class, because it shouldn't be instantiated. 
+Class ```Reference``` is a representation of arrows between UML blocks.
 
-Hierarchy:
-```
-Reference
- | Association
- | Aggregation
- | Composition
- └ Generalization
-```
-
+Contains properties:
+- ```id``` - id of ```Reference``` object
+- ```referenceType``` - ```ReferenceType``` of ```Reference``` object
+- ```source``` - ```Type``` object that holds ```Reference```
+- ```target``` - ```Type``` object that receives ```Reference```
 
 ### Property
 Class ```Property``` is a data stucture that holds all information about class property.
