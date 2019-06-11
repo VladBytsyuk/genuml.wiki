@@ -1,11 +1,11 @@
 Inner application layer. Contains only core data structures. 
-Hasn't any dependency on other application layers.
+Has no dependencies on other application layers.
 In project placed at ```/domain``` package.
 
 ## Model
 Class ```Model``` is a representation of project ```Element``` and ```Reference``` instances. 
 
-Can be represented as directed graph, where```Element``` instances are verticies
+Can be represented as directed graph, where ```Element``` instances are verticies
 and ```Reference``` instances are edges.
 
 Contains properties:
@@ -20,7 +20,7 @@ Contains properties:
 - ```elementType``` - ```ElementType``` of ```Element``` object
 - ```name``` - name of ```Element``` object
 - ```properties``` - list of ```Property``` that describe all properties (fields)
-declared in this ```Element```  object
+declared in this ```Element``` object
 - ```methods``` - list of ```Method``` that describe all methods declared in this ```Element``` object
 
 ### ElementType
