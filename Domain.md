@@ -3,10 +3,9 @@ Hasn't any dependency on other application layers.
 In project placed at ```/domain``` package.
 
 ## Model
-Class ```Model``` is a representation of project ```Type``` instances and dependecies
-between them. 
+Class ```Model``` is a representation of project ```Element``` and ```Reference``` instances. 
 
-Can be represented as directed graph, where```Type``` instances are verticies
+Can be represented as directed graph, where```Element``` instances are verticies
 and ```Reference``` instances are edges.
 
 Contains properties:
@@ -18,7 +17,7 @@ Class ```Element``` is a representation of UML block.
 
 Contains properties:
 - ```id``` - id of ```Element``` object
-- ```elementType``` - ```ElementType``` of ```Type``` object
+- ```elementType``` - ```ElementType``` of ```Element``` object
 - ```name``` - name of ```Element``` object
 - ```properties``` - list of ```Property``` that describe all properties (fields)
 declared in this ```Element```  object
@@ -38,12 +37,12 @@ Class ```Reference``` is a representation of arrows between UML blocks.
 Contains properties:
 - ```id``` - id of ```Reference``` object
 - ```referenceType``` - ```ReferenceType``` of ```Reference``` object
-- ```source``` - ```Type``` object that holds ```Reference```
-- ```target``` - ```Type``` object that receives ```Reference```
+- ```source``` - ```Element``` object that holds ```Reference```
+- ```target``` - ```Element``` object that receives ```Reference```
 
 ### Property
 Class ```Property``` is a data stucture that holds all information about class property.
-Stored in a ```Type``` as a property.
+Stored in a ```Element``` as a property.
 
 Contains properties:
 - ```visibilityModifier``` - instance of enum class ```VisibilityModifier```
@@ -55,7 +54,7 @@ Contains properties:
 
 ### Method
 Class ```Method``` is a data stucture that holds all information about class method.
-Stored in a ```Type``` as a property.
+Stored in a ```Element``` as a property.
 
 Contains properties:
 - ```visibilityModifier``` - instance of enum class ```VisibilityModifier```
@@ -84,12 +83,12 @@ Class ```VisibilityModifier``` is an enum class that contain values ```PUBLIC```
 
 
 ## ElementPresentation
-Class ```ElementPresentation``` holds conformity on ```Type``` id and its visual representation, such as:
+Class ```ElementPresentation``` holds conformity on ```Element``` id and its visual representation, such as:
 - ```id``` - id of ```Element``` instance
 - ```coordinate``` - ```Coordinate``` of element left-top corner
-- ```size``` - ```Size``` of ```Type``` UML block on canvas
-- ```arrownsPositions``` - list of ```ArrowCoordinates``` for all ```Reference``` instances from ```Type.references```
-- ```style``` - ```BlockStyle``` of ```Type``` UML block
+- ```size``` - ```Size``` of ```Element``` UML block on canvas
+- ```arrownsPositions``` - list of ```ArrowCoordinates``` for all ```Reference``` instances from ```Element.references```
+- ```style``` - ```BlockStyle``` of ```Element``` UML block
 
 It's used to save in Model any change that user commits in the editor (such as increasing UML block or reorganizing references).
 
