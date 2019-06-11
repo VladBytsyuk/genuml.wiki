@@ -81,8 +81,9 @@ Class ```VisibilityModifier``` is an enum class that contain values ```PUBLIC```
 ![Model UML scheme](https://github.com/VladBytsyuk/genuml/blob/develop/img/domain/model_uml_filled.png)
 
 
+## Presentation
 
-## ElementPresentation
+### ElementPresentation
 Class ```ElementPresentation``` holds conformity on ```Element``` id and its visual representation, such as:
 - ```id``` - id of ```Element``` instance
 - ```coordinate``` - ```Coordinate``` of element left-top corner
@@ -108,7 +109,7 @@ Contains properties:
 - ```fontSize``` - value of UML block font size
 
 
-## ArrowPresentation
+### ArrowPresentation
 Class ```ArrowPresentation``` is a data structure that holds:
 - ```id``` - id of ```Reference``` instance
 - ```start``` - ```Coordinate``` of arrow start
