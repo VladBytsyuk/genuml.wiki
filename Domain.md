@@ -10,24 +10,23 @@ Can be represented as directed graph, where```Type``` instances are verticies
 and ```Reference``` instances are edges.
 
 Contains properties:
-- ```types``` - list of all ```Type``` object
+- ```elements``` - list of all ```Element``` object
 - ```references``` - list of all ```Reference``` object
+
+### Element
+Class ```Element``` is a representation of UML block.
+
+Contains properties:
+- ```id``` - id of ```Element``` object
+- ```elementType``` - ```ElementType``` of ```Type``` object
+- ```name``` - name of ```Element``` object
+- ```properties``` - list of ```Property``` that describe all properties (fields)
+declared in this ```Element```  object
+- ```methods``` - list of ```Method``` that describe all methods declared in this ```Element``` object
 
 ### ElementType
 Class ```ElementType``` is an enum class that contain values ```INTERFACE```, ```FINAL_CLASS```,
 ```OPEN_CLASS```, ```ABSTRACT_CLASS``` and ```ENUM_CLASS```. *(values can be added in the future)*
-
-### Type
-Class ```Type``` is a representation of UML block. 
-It's an abstract class, because it shouldn't be instantiated.
-
-Contains properties:
-- ```id``` - id of ```Type``` object
-- ```elementType``` - ```ElementType``` of ```Type``` object
-- ```name``` - name of ```Type``` object
-- ```properties``` - list of ```Property``` that describe all properties (fields)
-declared in this ```Type```  object
-- ```methods``` - list of ```Method``` that describe all methods declared in this ```Type``` object
 
 ### ReferenceType
 Class ```ReferenceType``` is an enum class that contain values ```ASSOCIATION```, ```AGGREGATION```,
@@ -86,7 +85,7 @@ Class ```VisibilityModifier``` is an enum class that contain values ```PUBLIC```
 
 ## ElementPresentation
 Class ```ElementPresentation``` holds conformity on ```Type``` id and its visual representation, such as:
-- ```id``` - id of ```Type``` instance
+- ```id``` - id of ```Element``` instance
 - ```coordinate``` - ```Coordinate``` of element left-top corner
 - ```size``` - ```Size``` of ```Type``` UML block on canvas
 - ```arrownsPositions``` - list of ```ArrowCoordinates``` for all ```Reference``` instances from ```Type.references```
