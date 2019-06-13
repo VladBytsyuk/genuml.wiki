@@ -53,8 +53,15 @@ Return: result of ```createReference(source, target, ReferenceType.GENERALIZATIO
 ## createElementPresentation(coordinate)
 Return ```ElementPresentation``` instance with:
 - ```coordinate``` - ```Coordinate``` of element left-top corner given from function argument
-- ```size``` - default ```Size``` of ```Element``` UML block on canvas
-- ```style``` - default ```ElementStyle``` of ```Element``` UML block
+- ```size``` - ```Default.Element.SIZE```
+- ```style``` - ```createElementStyleDefault()```
+
+## createElementStyleDefault()
+Return ```ElementStyle``` instance with:
+- ```bkgColor``` - ```Default.Element.Color.BACKGROUND```
+- ```borderColor``` - ```Default.Element.Color.BORDER```
+- ```fontColor``` - ```Default.Element.Font.COLOR```
+- ```fontSize``` - ```Default.Element.Font.SIZE```
 
 
 # Constants
