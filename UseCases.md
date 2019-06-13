@@ -16,19 +16,19 @@ Return: ```Element``` instance with
 - ```properties``` - empty list
 - ```methods``` - empty list
 
-### createInterface(name)
+#### createInterface(name)
 Return: result of ```createElement(name, ElementType.INTERFACE)```
 
-### createOpenClass(name)
+#### createOpenClass(name)
 Return: result of ```createElement(name, ElementType.OPEN_CLASS)```
 
-### createFinalClass(name)
+#### createFinalClass(name)
 Return: result of ```createElement(name, ElementType.FINAL_CLASS)```
 
-### createAbstractClass(name)
+#### createAbstractClass(name)
 Return: result of ```createElement(name, ElementType.ABSTRACT_CLASS)```
 
-### createEnumClass(name)
+#### createEnumClass(name)
 Return: result of ```createElement(name, ElementType.ENUM_CLASS)```
 
 ## createReference(source, target, type)
@@ -38,16 +38,16 @@ Return: ```Reference``` instance with
 - ```source``` - source ```Element``` given from function argument
 - ```target``` - target ```Element``` given from function argument
 
-### createReferenceAssociation(source, target)
+#### createReferenceAssociation(source, target)
 Return: result of ```createReference(source, target, ReferenceType.ASSOCIATION)```
 
-### createReferenceAggregation(source, target)
+#### createReferenceAggregation(source, target)
 Return: result of ```createReference(source, target, ReferenceType.AGGREGATION)```
 
-### createReferenceComposition(source, target)
+#### createReferenceComposition(source, target)
 Return: result of ```createReference(source, target, ReferenceType.COMPOSITION)```
 
-### createReferenceGeneralization(source, target)
+#### createReferenceGeneralization(source, target)
 Return: result of ```createReference(source, target, ReferenceType.GENERALIZATION)```
 
 ## createElementPresentation(coordinate)
