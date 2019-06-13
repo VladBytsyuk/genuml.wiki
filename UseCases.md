@@ -5,16 +5,17 @@ Use Cases should provide functionality of:
 - Creating / Editing / Deleting of UML arrows between UML blocks
 - Change visual representation of UML blocks / arrows
 
+## Templates
+Use cases should contain spawn functions that creates ```Element``` and ```Reference``` instances with given argument by template.
 
-### Model.addReference(type, source, target)
-Creates new instance of ```Reference``` with given ```type``` from ```source``` ```Element``` to ```target``` ```Element```
+### createOpenClass(name)
+Return: ```Element``` instance with 
+- ```id``` - generated id
+- ```elementType``` - ```Element.Type.OPEN_CLASS```
+- ```name``` - name given from function argument
+- ```properties``` - empty list
+- ```methods``` - empty list
 
-Arguments:
-- type - ```ReferenceType```
-- source - ```Element``` that sends ```Reference```
-- target - ```Element``` that received ```Reference```
-
-Return type: ```Reference```
 
 
 ------------------------
