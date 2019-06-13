@@ -38,16 +38,16 @@ Return: ```Reference``` instance with
 - ```source``` - source ```Element``` given from function argument
 - ```target``` - target ```Element``` given from function argument
 
-### createAssociationReference(source, target)
+### createReferenceAssociation(source, target)
 Return: result of ```createReference(source, target, ReferenceType.ASSOCIATION)```
 
-### createAggregationReference(source, target)
+### createReferenceAggregation(source, target)
 Return: result of ```createReference(source, target, ReferenceType.AGGREGATION)```
 
-### createCompositionReference(source, target)
+### createReferenceComposition(source, target)
 Return: result of ```createReference(source, target, ReferenceType.COMPOSITION)```
 
-### createGeneralizationReference(source, target)
+### createReferenceGeneralization(source, target)
 Return: result of ```createReference(source, target, ReferenceType.GENERALIZATION)```
 
 ## createElementPresentation(coordinate)
