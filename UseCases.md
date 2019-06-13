@@ -28,6 +28,25 @@ Return: result of ```createClass(name, ElementType.ABSTRACT_CLASS)
 ### createEnumClass(name)
 Return: result of ```createClass(name, ElementType.ENUM_CLASS)
 
+## createReference(source, target, type)
+Return: ```Reference``` instance with 
+- ```id``` - generated id
+- ```referenceType``` - ```ReferenceType``` given from function argument
+- ```source``` - source ```Element``` given from function argument
+- ```target``` - target ```Element``` given from function argument
+
+### createAssociationReference(source, target)
+Return: result of ```createReference(source, target,, ReferenceType.ASSOCIATION)```
+
+### createAggregationReference(source, target)
+Return: result of ```createReference(source, target,, ReferenceType.AGGREGATION)```
+
+### createCompositionReference(source, target)
+Return: result of ```createReference(source, target,, ReferenceType.COMPOSITION)```
+
+### createGeneralizationReference(source, target)
+Return: result of ```createReference(source, target,, ReferenceType.GENERALIZATION)```
+
 
 ------------------------
 [Back](Architecture)
