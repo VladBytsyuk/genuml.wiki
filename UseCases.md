@@ -5,10 +5,10 @@ Use Cases should provide functionality of:
 - Creating / Editing / Deleting of UML arrows between UML blocks
 - Change visual representation of UML blocks / arrows
 
-## Templates
+# Templates
 Use cases should contain spawn functions that creates ```Element``` and ```Reference``` instances with given argument by template.
 
-### createClass(name, type)
+## createClass(name, type)
 Return: ```Element``` instance with 
 - ```id``` - generated id
 - ```elementType``` - type given from function argument
