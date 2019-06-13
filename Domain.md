@@ -77,10 +77,6 @@ Class ```VisibilityModifier``` is an enum class that contain values ```PUBLIC```
 ```PROTECTED``` and ```INTERNAL```.
 
 
-## Model UML scheme
-![Model UML scheme](https://github.com/VladBytsyuk/genuml/blob/develop/img/domain/model_uml_filled.png)
-
-
 ## Presentation
 
 ### ElementPresentation
