@@ -58,7 +58,11 @@ Return ```ElementPresentation``` instance with:
 
 
 # Constants
-- *DEFAULT_ELEMENT_SIZE* - ```Size``` instance with ```(width, height) = (360, 480)```
+- **Default.Element.SIZE** - ```Size``` instance with ```(width, height) = (360, 480)```
+- **Default.Element.Color.BACKGROUND** - ```#FFFFFF```
+- **Default.Element.Color.BORDER** - ```#000000```
+- **Default.Element.Font.COLOR** - ```#000000```
+- **Default.Element.Font.SIZE** - ```16```
 
 
 ------------------------
