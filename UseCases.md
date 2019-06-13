@@ -5,9 +5,11 @@ Use Cases should provide functionality of:
 - Editing of UML blocks
 - Deleting of UML blocks
 
+
 - Creating of UML arrows between UML blocks
 - Editing of UML arrows
 - Deleting of UML arrows
+
 
 - Change visual representation of UML blocks
 - Change visual representation of UML arrows
