@@ -1,9 +1,9 @@
 Inner application layer. Has dependency only on Domain layer. In project placed at ```/usecases``` package.
 
 Use Cases should provide functionality of:
-- Creating/Editing/Deleting of UML blocks
-- Creating/Editing/Deleting of UML arrows between UML blocks
-- Change visual representation of UML blocks/arrows
+- Creating / Editing / Deleting of UML blocks
+- Creating / Editing / Deleting of UML arrows between UML blocks
+- Change visual representation of UML blocks / arrows
 
 
 ### Model.addReference(type, source, target)
