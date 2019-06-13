@@ -3,7 +3,7 @@ Has no dependencies on other application layers.
 In project placed at ```/domain``` package.
 
 ## Model
-Class ```Model``` is a representation of project ```Element``` and ```Reference``` instances. 
+Class ```Model``` is a representation of project ```Element``` and ```Reference``` instances. It is a top level class of whole Domain module.
 
 Can be represented as directed graph, where ```Element``` instances are verticies
 and ```Reference``` instances are edges.
