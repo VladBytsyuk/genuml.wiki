@@ -65,7 +65,7 @@ Return ```ElementStyle``` instance with:
 
 
 # Constants
-- **Default.Element.SIZE** - ```Size``` instance with ```(width, height) = (360, 480)```
+- **Default.Element.SIZE** - ```Size(width = 360, height = 480)```
 - **Default.Element.Color.BACKGROUND** - ```#FFFFFF```
 - **Default.Element.Color.BORDER** - ```#000000```
 - **Default.Element.Font.COLOR** - ```#000000```
