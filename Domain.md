@@ -22,6 +22,7 @@ Contains properties:
 - ```properties``` - list of ```Property``` that describe all properties (fields)
 declared in this ```Element``` object
 - ```methods``` - list of ```Method``` that describe all methods declared in this ```Element``` object
+- ```presentation``` - ```ElementPresentation``` visual characteristic of ```Element``` instance
 
 ### ElementType
 Class ```ElementType``` is an enum class that contain values ```INTERFACE```, ```FINAL_CLASS```,
@@ -39,6 +40,7 @@ Contains properties:
 - ```referenceType``` - ```ReferenceType``` of ```Reference``` object
 - ```source``` - ```Element``` object that holds ```Reference```
 - ```target``` - ```Element``` object that receives ```Reference```
+- ```presentation``` - ```ReferencePresentation``` visual characteristic of ```Reference``` instance
 
 ### Property
 Class ```Property``` is a data stucture that holds all information about class property.
@@ -77,11 +79,8 @@ Class ```VisibilityModifier``` is an enum class that contain values ```PUBLIC```
 ```PROTECTED``` and ```INTERNAL```.
 
 
-## Presentation
-
 ### ElementPresentation
 Class ```ElementPresentation``` holds conformity on ```Element``` id and its visual representation, such as:
-- ```id``` - id of ```Element``` instance
 - ```coordinate``` - ```Coordinate``` of element left-top corner
 - ```size``` - ```Size``` of ```Element``` UML block on canvas
 - ```style``` - ```ElementStyle``` of ```Element``` UML block
@@ -107,7 +106,6 @@ Contains properties:
 
 ### ArrowPresentation
 Class ```ArrowPresentation``` is a data structure that holds:
-- ```id``` - id of ```Reference``` instance
 - ```start``` - ```Coordinate``` of arrow start
 - ```end``` - ```Coordinate``` of arrow end
 - ```style``` - ```ArrowStyle``` of arrow
