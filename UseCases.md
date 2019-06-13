@@ -50,6 +50,13 @@ Return: result of ```createReference(source, target, ReferenceType.COMPOSITION)`
 ### createGeneralizationReference(source, target)
 Return: result of ```createReference(source, target, ReferenceType.GENERALIZATION)```
 
+## createElementPresentation()
+Return ```ElementPresentation``` instance with:
+- ```id``` - id of ```Element``` instance
+- ```coordinate``` - ```Coordinate``` of element left-top corner
+- ```size``` - ```Size``` of ```Element``` UML block on canvas
+- ```style``` - ```ElementStyle``` of ```Element``` UML block
+
 
 ------------------------
 [Back](Architecture)
