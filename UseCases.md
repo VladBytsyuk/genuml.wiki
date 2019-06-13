@@ -8,7 +8,7 @@ Use Cases should provide functionality of:
 # Templates
 Use cases should contain spawn functions that creates ```Element``` and ```Reference``` instances with given argument by template.
 
-## createClass(name, type)
+## createElement(name, type)
 Return: ```Element``` instance with 
 - ```id``` - generated id
 - ```elementType``` - type given from function argument
@@ -16,17 +16,20 @@ Return: ```Element``` instance with
 - ```properties``` - empty list
 - ```methods``` - empty list
 
+### createInterface(name)
+Return: result of ```createElement(name, ElementType.INTERFACE)
+
 ### createOpenClass(name)
-Return: result of ```createClass(name, ElementType.OPEN_CLASS)
+Return: result of ```createElement(name, ElementType.OPEN_CLASS)
 
 ### createFinalClass(name)
-Return: result of ```createClass(name, ElementType.FINAL_CLASS)
+Return: result of ```createElement(name, ElementType.FINAL_CLASS)
 
 ### createAbstractClass(name)
-Return: result of ```createClass(name, ElementType.ABSTRACT_CLASS)
+Return: result of ```createElement(name, ElementType.ABSTRACT_CLASS)
 
 ### createEnumClass(name)
-Return: result of ```createClass(name, ElementType.ENUM_CLASS)
+Return: result of ```createElement(name, ElementType.ENUM_CLASS)
 
 ## createReference(source, target, type)
 Return: ```Reference``` instance with 
