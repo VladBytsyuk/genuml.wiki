@@ -50,7 +50,7 @@ Return: result of ```createReference(source, target, ReferenceType.COMPOSITION)`
 #### createReferenceGeneralization(source, target)
 Return: result of ```createReference(source, target, ReferenceType.GENERALIZATION)```
 
-## createElementPresentation(coordinate, styleElement = DeafaultStyle.Element())
+## ```createElementPresentation(coordinate, styleElement = DeafaultStyle.Element())```
 Return ```ElementPresentation``` instance with:
 - ```coordinate``` - ```Coordinate``` of element left-top corner given from function argument
 - ```size``` - ```styleElement.size```
