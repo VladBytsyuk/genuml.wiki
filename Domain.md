@@ -22,7 +22,7 @@ Contains properties:
 - ```properties``` - list of ```Property``` that describe all properties (fields)
 declared in this ```Element``` object
 - ```methods``` - list of ```Method``` that describe all methods declared in this ```Element``` object
-- ```presentation``` - ```ElementPresentation``` visual characteristic of ```Element``` instance
+- ```presentation``` - ```ElementPresentation``` visual characteristic of ```Element``` instance that must be saved in model
 
 ### ElementType
 Class ```ElementType``` is an enum class that contain values ```INTERFACE```, ```FINAL_CLASS```,
