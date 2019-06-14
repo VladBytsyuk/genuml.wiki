@@ -56,7 +56,7 @@ Return ```ElementPresentation``` instance with:
 - ```size``` - ```Default.Element.SIZE```
 - ```style``` - ```createElementStyleDefault()```
 
-## createElementStyleDefault()
+### createElementStyleDefault()
 Return ```ElementStyle``` instance with:
 - ```bkgColor``` - ```Default.Element.Color.BACKGROUND```
 - ```borderColor``` - ```Default.Element.Color.BORDER```
@@ -68,7 +68,7 @@ Return ```ElementStyle``` instance with:
 - ```end``` - ```Coordinate``` of arrow end given from function argument
 - ```style``` - ```createArrowStyleDefault()```
 
-## createArrowStyleDefault()
+### createArrowStyleDefault()
 - ```color``` - ```Deafult.Arrow.Color.BACKGROUND```
 - ```strokeColor``` - ```Default.Arrow.Color.BORDER```
 - ```fontColor``` - ```Default.Arrow.Font.COLOR```
