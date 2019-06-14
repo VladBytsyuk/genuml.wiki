@@ -78,19 +78,38 @@ Return ```ArrowStyle``` instance with:
 - ```thickness``` - ```Default.Arrow.Font.THICKNESS```
 
 
-# Constants
-- **Default.Element.SIZE** - ```Size(width = 360, height = 480)```
-- **Default.Element.Color.BACKGROUND** - ```#FFFFFF```
-- **Default.Element.Color.BORDER** - ```#000000```
-- **Default.Element.Font.COLOR** - ```#000000```
-- **Default.Element.Font.SIZE** - ```16```
+# Style
+An abstract class that defines style values for presentation. Contains only abstract values.
 
-- **Default.Arrow.Color.BACKGROUND*** - ```#000000```
-- **Default.Arrow.Color.BORDER*** - ```#000000```
-- **Default.Arrow.Font.COLOR** - ```#000000```
-- **Default.Arrow.Font.SIZE** - ```12```
-- **Default.Arrow.Font.THICKNESS** - ```2```
+### Style.Element
+- ```size``` - ```Coordinate``` object
+- ```colorBackground``` - string with HEX color code
+- ```colorBorder``` - string with HEX color code
+- ```fontColor``` - string with HEX color code
+- ```fontSize``` - integer in pixels
 
+### Style.Arrow
+- ```colorBackground``` - string with HEX color code
+- ```colorStroke``` - string with HEX color code
+- ```fontColor``` - string with HEX color code
+- ```fontSize``` - integer in pixels
+- ```fontThickness``` - integer in pixels
+
+## DefaultStyle
+
+### DefaultStyle.Element
+- ```size``` - ```Size(width = 360, height = 480)```
+- ```colorBackground``` - ```#FFFFFF```
+- ```colorBorder``` - ```#000000```
+- ```fontColor``` - ```#000000```
+- ```fontSize``` - ```16```
+
+### DefaultStyle.Arrow
+- ```colorBackground``` - ```#000000```
+- ```colorStroke``` - ```#000000```
+- ```fontColor``` - ```#000000```
+- ```fontSize``` - ```12```
+- ```fontThickness``` - ```2```
 
 ------------------------
 [Back](Architecture)
