@@ -50,11 +50,11 @@ Return: result of ```createReference(source, target, ReferenceType.COMPOSITION)`
 #### createReferenceGeneralization(source, target)
 Return: result of ```createReference(source, target, ReferenceType.GENERALIZATION)```
 
-## createElementPresentation(coordinate)
+## createElementPresentation(coordinate, styleElement = DeafaultStyle.Element())
 Return ```ElementPresentation``` instance with:
 - ```coordinate``` - ```Coordinate``` of element left-top corner given from function argument
-- ```size``` - ```DefaultStyleElement.size```
-- ```style``` - ```createElementStyleDefault(styleELement = DefaultStyle.Element())```
+- ```size``` - ```styleElement.size```
+- ```style``` - ```createElementStyleDefault(styleELement)```
 
 #### createElementStyleDefault(styleElement)
 Return ```ElementStyle``` instance with:
@@ -63,11 +63,11 @@ Return ```ElementStyle``` instance with:
 - ```fontColor``` - ```styleElement.fontColor```
 - ```fontSize``` - ```styleElement.fontSize```
 
-## createArrowPresentation(start, end)
+## createArrowPresentation(start, end, styleArrow = DeafultStyle.Arrow())
 Return ```ArrowPresentation``` instance with:
 - ```start``` - ```Coordinate``` of arrow start given from function argument
 - ```end``` - ```Coordinate``` of arrow end given from function argument
-- ```style``` - ```createArrowStyleDefault(styleArrow = DefaultStyle.Arrow())```
+- ```style``` - ```createArrowStyleDefault(styleArrow)```
 
 #### createArrowStyleDefault(styleArrow)
 Return ```ArrowStyle``` instance with:
