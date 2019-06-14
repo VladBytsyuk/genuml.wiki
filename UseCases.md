@@ -82,7 +82,7 @@ Return ```ArrowStyle``` instance with:
 An abstract class that defines style values for presentation. Contains only abstract values.
 
 ### Style.Element
-- ```size``` - ```Coordinate``` object
+- ```size``` - ```Size``` object
 - ```colorBackground``` - string with HEX color code
 - ```colorBorder``` - string with HEX color code
 - ```fontColor``` - string with HEX color code
