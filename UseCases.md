@@ -50,7 +50,7 @@ Return: result of ```createReference(source, target, ReferenceType.COMPOSITION)`
 #### createReferenceGeneralization(source, target)
 Return: result of ```createReference(source, target, ReferenceType.GENERALIZATION)```
 
-## ```createElementPresentation(coordinate, styleElement = DeafaultStyle.Element())```
+### createElementPresentation(coordinate, styleElement = DeafaultStyle.Element())
 Return ```ElementPresentation``` instance with:
 - ```coordinate``` - ```Coordinate``` of element left-top corner given from function argument
 - ```size``` - ```styleElement.size```
@@ -63,7 +63,7 @@ Return ```ElementStyle``` instance with:
 - ```fontColor``` - ```styleElement.fontColor```
 - ```fontSize``` - ```styleElement.fontSize```
 
-## createArrowPresentation(start, end, styleArrow = DeafultStyle.Arrow())
+### createArrowPresentation(start, end, styleArrow = DeafultStyle.Arrow())
 Return ```ArrowPresentation``` instance with:
 - ```start``` - ```Coordinate``` of arrow start given from function argument
 - ```end``` - ```Coordinate``` of arrow end given from function argument
