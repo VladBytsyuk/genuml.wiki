@@ -83,8 +83,8 @@ Return ```ElementStyle``` instance with:
 - **Default.Element.Font.COLOR** - ```#000000```
 - **Default.Element.Font.SIZE** - ```16```
 
-- **Deafult.Arrow.Color.BACKGROUND*** - ```#000000```
-- **Deafult.Arrow.Color.BORDER*** - ```#000000```
+- **Default.Arrow.Color.BACKGROUND*** - ```#000000```
+- **Default.Arrow.Color.BORDER*** - ```#000000```
 - **Default.Arrow.Font.COLOR** - ```#000000```
 - **Default.Arrow.Font.SIZE** - ```12```
 - **Default.Arrow.Font.THICKNESS** - ```2```
