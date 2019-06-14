@@ -63,6 +63,18 @@ Return ```ElementStyle``` instance with:
 - ```fontColor``` - ```Default.Element.Font.COLOR```
 - ```fontSize``` - ```Default.Element.Font.SIZE```
 
+## createArrowPresentation(start, end)
+- ```start``` - ```Coordinate``` of arrow start given from function argument
+- ```end``` - ```Coordinate``` of arrow end given from function argument
+- ```style``` - ```createArrowStyleDefault()```
+
+## createArrowStyleDefault()
+- ```color``` - ```Deafult.Arrow.Color.BACKGROUND```
+- ```strokeColor``` - ```Default.Arrow.Color.BORDER```
+- ```fontColor``` - ```Default.Arrow.Font.COLOR```
+- ```fontSize``` - ```Default.Arrow.Font.SIZE```
+- ```thickness``` - ```Default.Arrow.Font.THICKNESS```
+
 
 # Constants
 - **Default.Element.SIZE** - ```Size(width = 360, height = 480)```
@@ -70,6 +82,12 @@ Return ```ElementStyle``` instance with:
 - **Default.Element.Color.BORDER** - ```#000000```
 - **Default.Element.Font.COLOR** - ```#000000```
 - **Default.Element.Font.SIZE** - ```16```
+
+- **Deafult.Arrow.Color.BACKGROUND*** - ```#000000```
+- **Deafult.Arrow.Color.BORDER*** - ```#000000```
+- **Default.Arrow.Font.COLOR** - ```#000000```
+- **Default.Arrow.Font.SIZE** - ```12```
+- **Default.Arrow.Font.THICKNESS** - ```2```
 
 
 ------------------------
