@@ -53,29 +53,29 @@ Return: result of ```createReference(source, target, ReferenceType.GENERALIZATIO
 ## createElementPresentation(coordinate)
 Return ```ElementPresentation``` instance with:
 - ```coordinate``` - ```Coordinate``` of element left-top corner given from function argument
-- ```size``` - ```Default.Element.SIZE```
-- ```style``` - ```createElementStyleDefault()```
+- ```size``` - ```DefaultStyleElement.size```
+- ```style``` - ```createElementStyleDefault(styleELement = DefaultStyle.Element())```
 
-#### createElementStyleDefault()
+#### createElementStyleDefault(styleElement)
 Return ```ElementStyle``` instance with:
-- ```bkgColor``` - ```Default.Element.Color.BACKGROUND```
-- ```borderColor``` - ```Default.Element.Color.BORDER```
-- ```fontColor``` - ```Default.Element.Font.COLOR```
-- ```fontSize``` - ```Default.Element.Font.SIZE```
+- ```bkgColor``` - ```styleElement.colorBackround```
+- ```borderColor``` - ```styleElement.colorBorder```
+- ```fontColor``` - ```styleElement.fontColor```
+- ```fontSize``` - ```styleElement.fontSize```
 
 ## createArrowPresentation(start, end)
 Return ```ArrowPresentation``` instance with:
 - ```start``` - ```Coordinate``` of arrow start given from function argument
 - ```end``` - ```Coordinate``` of arrow end given from function argument
-- ```style``` - ```createArrowStyleDefault()```
+- ```style``` - ```createArrowStyleDefault(styleArrow = DefaultStyle.Arrow())```
 
-#### createArrowStyleDefault()
+#### createArrowStyleDefault(styleArrow)
 Return ```ArrowStyle``` instance with:
-- ```color``` - ```Deafult.Arrow.Color.BACKGROUND```
-- ```strokeColor``` - ```Default.Arrow.Color.BORDER```
-- ```fontColor``` - ```Default.Arrow.Font.COLOR```
-- ```fontSize``` - ```Default.Arrow.Font.SIZE```
-- ```thickness``` - ```Default.Arrow.Font.THICKNESS```
+- ```color``` - ```styleArrow.color```
+- ```strokeColor``` - ```styleArrow.colorStroke```
+- ```fontColor``` - ```styleArrow.fontColor```
+- ```fontSize``` - ```styleArrow.fontSize```
+- ```thickness``` - ```styleArrow.thickness```
 
 
 # Style
@@ -89,11 +89,11 @@ An abstract class that defines style values for presentation. Contains only abst
 - ```fontSize``` - integer in pixels
 
 ### Style.Arrow
-- ```colorBackground``` - string with HEX color code
+- ```color``` - string with HEX color code
 - ```colorStroke``` - string with HEX color code
 - ```fontColor``` - string with HEX color code
 - ```fontSize``` - integer in pixels
-- ```fontThickness``` - integer in pixels
+- ```thickness``` - integer in pixels
 
 ## DefaultStyle
 
@@ -105,11 +105,11 @@ An abstract class that defines style values for presentation. Contains only abst
 - ```fontSize``` - ```16```
 
 ### DefaultStyle.Arrow
-- ```colorBackground``` - ```#000000```
+- ```color``` - ```#000000```
 - ```colorStroke``` - ```#000000```
 - ```fontColor``` - ```#000000```
 - ```fontSize``` - ```12```
-- ```fontThickness``` - ```2```
+- ```thickness``` - ```2```
 
 ------------------------
 [Back](Architecture)
