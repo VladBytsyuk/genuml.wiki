@@ -5,16 +5,17 @@ Use Cases should provide functionality of:
 - Creating / Editing / Deleting of UML arrows between UML blocks
 - Change visual representation of UML blocks / arrows
 
-# Templates
+# Creators
 Use cases should contain spawn functions that creates ```Element``` and ```Reference``` instances with given argument by template.
 
-## createElement(name, type)
+## createElement(name, type, coordinate)
 Return: ```Element``` instance with 
 - ```id``` - generated id
 - ```elementType``` - type given from function argument
 - ```name``` - name given from function argument
 - ```properties``` - empty list
 - ```methods``` - empty list
+- ```presentation``` - ```createElementPresenation(coordinate)```
 
 #### createInterface(name)
 Return: result of ```createElement(name, ElementType.INTERFACE)```
@@ -31,12 +32,13 @@ Return: result of ```createElement(name, ElementType.ABSTRACT_CLASS)```
 #### createEnumClass(name)
 Return: result of ```createElement(name, ElementType.ENUM_CLASS)```
 
-## createReference(source, target, type)
+## createReference(source, target, type, start, end)
 Return: ```Reference``` instance with 
 - ```id``` - generated id
 - ```referenceType``` - ```ReferenceType``` given from function argument
 - ```source``` - source ```Element``` given from function argument
 - ```target``` - target ```Element``` given from function argument
+- ```presentation``` - ```createArrowPresentation(start, end)```
 
 #### createReferenceAssociation(source, target)
 Return: result of ```createReference(source, target, ReferenceType.ASSOCIATION)```
@@ -110,6 +112,7 @@ An abstract class that defines style values for presentation. Contains only abst
 - ```fontColor``` - ```#000000```
 - ```fontSize``` - ```12```
 - ```thickness``` - ```2```
+
 
 ------------------------
 [Back](Architecture)
